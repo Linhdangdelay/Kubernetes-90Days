@@ -1,0 +1,8 @@
+# Sử dụng image Nginx nhẹ từ Docker Hub
+FROM nginx:alpine
+
+# Copy file giao diện vào thư mục mặc định của Nginx
+COPY index.html /usr/share/nginx/html/index.html
+
+# Thông báo port mà container sẽ lắng nghe
+EXPOSE 80
